@@ -6,9 +6,9 @@
 
 I lead BIM delivery, build engineering automation tools, and teach engineers through practical, project-driven learning.
 
-[Personal Website](https://mohamedelmasri.com) ·
-[ME Academy](https://academy.mohamedelmasri.com) ·
-[LinkedIn](https://linkedin.com/in/mohamed-elmasri)
+[![Personal Website](https://img.shields.io/badge/Personal_Website-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohamedelmasri.com)
+[![ME Academy](https://img.shields.io/badge/ME_Academy-Learn-7B2CBF?style=for-the-badge&logo=bookstack&logoColor=white)](https://academy.mohamedelmasri.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamed-elmasri)
 
 </div>
 
@@ -72,8 +72,8 @@ I lead engineering and BIM delivery, develop software and automation solutions f
 
 ### Let's Connect
 
-[Website](https://mohamedelmasri.com) ·
-[ME Academy](https://academy.mohamedelmasri.com) ·
-[LinkedIn](https://linkedin.com/in/mohamed-elmasri)
+[![Website](https://img.shields.io/badge/Website-mohamedelmasri.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohamedelmasri.com)
+[![ME Academy](https://img.shields.io/badge/ME_Academy-Explore-7B2CBF?style=for-the-badge&logo=bookstack&logoColor=white)](https://academy.mohamedelmasri.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamed-elmasri)
 
 </div>
