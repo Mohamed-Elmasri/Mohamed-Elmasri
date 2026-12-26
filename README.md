@@ -4,11 +4,10 @@
 
 ### BIM & Engineering Leader · Software Developer · Educator
 
-I manage BIM on major developments, teach engineers how it's done, and run an engineering company.
+I lead BIM delivery, build engineering automation tools, and teach engineers through practical, project-driven learning.
 
 [Personal Website](https://mohamedelmasri.com) ·
 [ME Academy](https://academy.mohamedelmasri.com) ·
-[RadioBIM](https://radiobim.com) ·
 [LinkedIn](https://linkedin.com/in/mohamed-elmasri)
 
 </div>
@@ -17,32 +16,30 @@ I manage BIM on major developments, teach engineers how it's done, and run an en
 
 ## About Me
 
-I started as an engineer. The work kept asking for more.
+My work sits at the intersection of **BIM, engineering, software development, and education**.
 
-Large developments took me into **BIM management**. Automating repetitive work took me into **software development**. Building teams to deliver it took me into **business leadership**.
-
-I've served as BIM Manager on projects for **Red Sea Global, AMAALA, SEVEN, Qiddiya, Diriyah, and ROSHN**, and I teach other engineers what I learn through my project work.
+I lead engineering and BIM delivery, develop software and automation solutions for AEC workflows, and share practical knowledge with engineers. My project experience includes work associated with **Red Sea Global, AMAALA, SEVEN, Qiddiya, Diriyah, and ROSHN**.
 
 ## Areas of Expertise
 
 | Domain | Focus & Technologies |
 |---|---|
-| Engineering | Design coordination, construction documentation, shop drawings |
-| BIM & Digital Construction | Revit, Navisworks, ACC, ISO 19650, COBie, Scan-to-BIM |
-| Automation & AI | Dynamo, Revit API, C#, AI-assisted workflows |
-| Data & Project Controls | Power BI, Primavera P6, 4D simulation in Synchro |
+| BIM & Digital Construction | Revit, Navisworks, ACC, ISO 19650, COBie |
+| Engineering Delivery | Design coordination, construction documentation, shop drawings |
+| Automation & Development | Dynamo, Python, C#, .NET, Revit API |
+| Data & Project Controls | Power BI, Primavera P6, 4D BIM |
 
 ## What I'm Building
 
-- **[ME Academy](https://academy.mohamedelmasri.com)** — Practical courses in BIM, Dynamo for Revit, and engineering automation, built from real project experience.
-- **[RadioBIM](https://radiobim.com)** — A daily radar for AEC engineers, covering AI, MCP, add-ins, open source, courses, ideas, and tools.
-- **Engineering Automation Tools** — Software solutions, scripts, and Revit add-ins that make engineering workflows faster and more reliable.
+- **[ME Academy](https://academy.mohamedelmasri.com)** — Practical technical education in BIM, Dynamo, Python, and engineering automation.
+- **RadioBIM** — An AEC-focused intelligence initiative covering AI, MCP, add-ins, open-source tools, and developments in engineering technology.
+- **Engineering Automation Tools** — Software solutions, scripts, and Revit add-ins designed to improve engineering workflows.
 
 ## Professional Roles
 
-- **CEO & Managing Director** — Asset Engineering
-- **CFO** — Asset Group
-- **CFO** — Asset Technology
+- **Managing Director & Co-Founder** — Asset Engineering
+- **Co-Founder & CFO** — Asset Technology
+- **Partner** — Asset Group
 
 ## Tech Stack
 
@@ -70,12 +67,6 @@ I've served as BIM Manager on projects for **Red Sea Global, AMAALA, SEVEN, Qidd
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat&logo=visualstudio&logoColor=white)
 
 ---
-
-## How I Work
-
-- **Technical knowledge is only worth what it solves.** Every workflow, tool, and course should make delivery faster, cleaner, or easier.
-- **Automate what repeats.** Repetitive tasks are candidates for scripts, add-ins, or standards.
-- **Connect the model to the business.** Engineering data should inform schedules, costs, and decisions—not stay inside the model.
 
 <div align="center">
 
