@@ -10,6 +10,12 @@ I lead BIM delivery, build engineering automation tools, and teach engineers thr
 [![ME Academy](https://img.shields.io/badge/ME_Academy-Learn-7B2CBF?style=for-the-badge&logo=bookstack&logoColor=white)](https://academy.mohamedelmasri.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamed-elmasri)
 
+### Platforms & Companies
+
+[![RadioBIM](https://img.shields.io/badge/RadioBIM-Explore-243B53?style=for-the-badge&logo=radio&logoColor=white)](https://radiobim.com)
+[![Asset Group](https://img.shields.io/badge/Asset_Group-Explore-34495E?style=for-the-badge&logo=webauthn&logoColor=white)](https://asseteg.com)
+[![Asset Engineering](https://img.shields.io/badge/Asset_Engineering-Explore-087E8B?style=for-the-badge&logo=autodesk&logoColor=white)](https://engineering.asseteg.com)
+[![Asset Technology](https://img.shields.io/badge/Asset_Technology-Explore-5B4B8A?style=for-the-badge&logo=siemens&logoColor=white)](https://technology.asseteg.com)
 </div>
 
 ---
